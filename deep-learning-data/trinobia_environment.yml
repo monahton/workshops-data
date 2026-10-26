@@ -1,0 +1,23 @@
+
+name: trinobia_deeplearning
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - ipykernel
+  - jupyterlab
+  - notebook
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - plotly
+  - scikit-learn
+  - graphviz
+  - pydot
+  - pip:
+      - tensorflow
+      - torch
+      - torchvision
